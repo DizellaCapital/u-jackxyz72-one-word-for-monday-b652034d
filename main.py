@@ -16,7 +16,7 @@ say once and remember, and it slides into any sentence Monday would sit in:
 import os
 import sys
 
-WORD = "Daystar"
+WORD = "Daystar"  # 7 bytes: short for the bytes tie-break, well inside the 20-char gate.
 
 
 def main():
